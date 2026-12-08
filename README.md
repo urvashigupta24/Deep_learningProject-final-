@@ -3,7 +3,7 @@
 CS 4715 final project. Question: with 10%, 25%, or 100% of the labeled training images, when does full
 fine-tuning of an ImageNet-pretrained ResNet-18 beat a linear probe on its frozen features, with equal tuning budgets?
 
-## Design (matches the proposal)
+## Design 
 - **Data:** `torchvision.datasets.OxfordIIITPet` (`trainval` = 3,680, `test` = 3,669). `trainval` is split 80/20 by breed
   into a training pool (about 2,944) and a validation set (about 736), fixed by `SPLIT_SEED=0`. Subsets (10%, 25%, 100%)
   are stratified by breed and drawn per seed; both methods share the same subsets.
